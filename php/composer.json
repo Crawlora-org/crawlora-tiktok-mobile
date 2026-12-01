@@ -1,6 +1,6 @@
 {
   "name": "crawlora/tiktok-mobile",
-  "description": "Crawlora TikTok Mobile API client with 63 endpoints for mobile feed, search, video, creator, music, LIVE, and place endpoints",
+  "description": "PHP client for Crawlora's hosted TikTok Mobile API. Access mobile feed, search, video, creator, music, LIVE, and place endpoints.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -42,6 +42,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=tiktok-mobile-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-tiktok-mobile",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=tiktok-mobile-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-tiktok-mobile/blob/main/php/README.md"
   }
 }
