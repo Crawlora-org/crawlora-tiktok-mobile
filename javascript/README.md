@@ -3,6 +3,8 @@
 JavaScript and TypeScript client for Crawlora's hosted TikTok Mobile API.
 It exposes 63 API endpoints for mobile feed, search, video, creator, music, LIVE, and place endpoints through [Crawlora](https://crawlora.net/?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=tiktok-mobile-javascript-homepage). It does not run a browser or scrape TikTok Mobile locally. A Crawlora account and `CRAWLORA_API_KEY` are required, and API use is billed under your Crawlora account. Crawlora is independent from and not endorsed by TikTok Mobile or its owners.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=tiktok-mobile-javascript-playground) · [Sign up](https://crawlora.net/signup?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=tiktok-mobile-javascript-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=tiktok-mobile-javascript-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=tiktok-mobile-javascript-pricing)
+
 ## Install
 
 ```sh

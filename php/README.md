@@ -2,6 +2,8 @@
 
 This PHP package calls Crawlora's hosted TikTok Mobile API at `https://api.crawlora.net/api/v1`. It exposes 63 endpoints covering mobile feed, search, video, creator, music, LIVE, and place endpoints. It does not call or scrape TikTok Mobile directly. Requests require a Crawlora API key and use your Crawlora account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=tiktok-mobile-php-playground) · [Sign up](https://crawlora.net/signup?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=tiktok-mobile-php-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=tiktok-mobile-php-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=tiktok-mobile-php-pricing)
+
 ## Install
 
 ```sh

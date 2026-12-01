@@ -8,7 +8,7 @@
   <version>0.1.1</version>
   <packaging>jar</packaging>
   <name>Crawlora TikTok Mobile Java Client</name>
-  <description>Java client for Crawlora's hosted TikTok Mobile API, with mobile feed, search, video, creator, music, LIVE, and place endpoints. Requires a Crawlora API key.</description>
+  <description>Java client for Crawlora's hosted TikTok Mobile API. Access mobile feed, search, video, creator, music, LIVE, and place endpoints. Requires a Crawlora API key.</description>
   <url>https://crawlora.net/?utm_source=maven-central&amp;utm_medium=referral&amp;utm_campaign=platform-clients&amp;utm_content=tiktok-mobile-java-homepage</url>
   <licenses><license><name>MIT License</name><url>https://opensource.org/licenses/MIT</url><distribution>repo</distribution></license></licenses>
   <developers><developer><name>Crawlora</name><organization>Crawlora</organization><organizationUrl>https://crawlora.net/?utm_source=maven-central&amp;utm_medium=referral&amp;utm_campaign=platform-clients&amp;utm_content=tiktok-mobile-java-organization-homepage</organizationUrl></developer></developers>
